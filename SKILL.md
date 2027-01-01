@@ -1,6 +1,6 @@
 ---
 name: readme
-description: Create, update, or review a README file. Use when the user asks for a README, project documentation, repository front page, onboarding guide, or a review of an existing README; also use before publishing a repository publicly, or when install steps, commands, or APIs change and the README must be updated. Match depth to the request - a typo fix is not a README review. Produces a scannable, honest, accessible README with a mandatory core and project-specific optional sections.
+description: Use when the user asks for a README, repository front page, or onboarding guide; when reviewing an existing README; before publishing a repository publicly; or when install steps, commands, or APIs change and the README must be updated. Do not use for unrelated docs, AGENTS edits, or a typo fix.
 ---
 
 # README
